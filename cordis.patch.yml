@@ -1,0 +1,7 @@
+# dsh-cost-meter bundle layer: one Host row that registers the `costUsage`
+# session projection, plus the package's client module (discovered from
+# package.json dsh.client) which renders a composer dock pill.
+
+- insert:
+    - id: dsh-cost-meter
+      name: dsh-cost-meter

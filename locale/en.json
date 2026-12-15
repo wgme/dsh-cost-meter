@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cost meter",
+    "description": "Shows each answer's and the session's cost from provider-reported token usage and DeepSeek's official CNY list price, with a per-model breakdown. Peak/off-peak follows the official rule, including Chinese public holidays.",
+    "detail": "docs/DETAIL.md"
+  }
+}
